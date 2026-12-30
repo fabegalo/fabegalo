@@ -25,7 +25,30 @@ Atuo com tecnologia desde 2019, quando comecei como desenvolvedor, e hoje trabal
 
 No dia a dia construo aplicações **nativas** com Kotlin e Swift, soluções **multiplataforma** em Flutter e sistemas **web e back-end** com Laravel e PHP. Também trabalho com integração de APIs REST, serviços em nuvem (AWS) e bibliotecas nativas de baixo nível para Android e iOS.
 
+Fora do trabalho, desenvolvo a **Native Series**: projetos open source de recompilação estática que trazem jogos e dashboards clássicos de consoles para PCs modernos, com runtime nativo em C++. É onde eu estudo arquitetura de sistemas, binários, emulação de hardware e preservação de jogos na prática.
+
 Sou graduado em Análise e Desenvolvimento de Sistemas e curso Engenharia de Software.
+
+---
+
+## Native Series
+
+Recompilação de consoles clássicos para rodar de forma nativa em PCs modernos. Projetos experimentais, em desenvolvimento ativo.
+
+| Console | Projeto | Stack |
+| :--- | :--- | :--- |
+| Xbox 360 | **[x360-native](https://github.com/fabegalo/x360-native)** | `C++` |
+| PlayStation 3 | **[ps3-native](https://github.com/fabegalo/ps3-native)** | `C++` |
+| PlayStation 2 | **[ps2-native](https://github.com/fabegalo/ps2-native)** | `C++` |
+| PlayStation 1 | **[ps1-native](https://github.com/fabegalo/ps1-native)** | `C++` |
+| PSP | **[psp-native](https://github.com/fabegalo/psp-native)** | `C++` |
+| PS Vita | **[psvita-native](https://github.com/fabegalo/psvita-native)** | `C++` |
+| Xbox | **[xbox-native](https://github.com/fabegalo/xbox-native)** | `C++` |
+| Xbox One | **[xone-native](https://github.com/fabegalo/xone-native)** | `C++` |
+| Nintendo 64 | **[n64-native](https://github.com/fabegalo/n64-native)** | `C++` |
+| Super Nintendo | **[snes-native](https://github.com/fabegalo/snes-native)** | `Python` |
+| Mega Drive | **[megadrive-native](https://github.com/fabegalo/megadrive-native)** | `C++` |
+| Hub do ecossistema | **[native-hub](https://github.com/fabegalo/native-hub)** · **[native-projects](https://github.com/fabegalo/native-projects)** · **[native-achievements](https://github.com/fabegalo/native-achievements)** | `Python` `TypeScript` `C++` |
 
 ---
 
@@ -40,6 +63,10 @@ Sou graduado em Análise e Desenvolvimento de Sistemas e curso Engenharia de Sof
 **Web e Back-end**
 
 <img src="https://skillicons.dev/icons?i=laravel,php,java,python,js,html,css,tailwind&theme=dark" alt="Laravel, PHP, Java, Python, JavaScript, HTML, CSS, Tailwind" />
+
+**Sistemas**
+
+<img src="https://skillicons.dev/icons?i=cpp,c,rust,linux&theme=dark" alt="C++, C, Rust, Linux" />
 
 **Cloud e Ferramentas**
 
